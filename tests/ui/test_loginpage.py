@@ -21,3 +21,9 @@ class TestLogin:
             error = page.get_error_message()
             assert expected_outcome in error, \
                 f"Expected '{expected_outcome}' in error, but got '{error}'"
+
+    # def test_login_with_dynamic_user(driver, ui_base_url, dynamic_test_user):
+    #     page = LoginPage(driver)
+    #     page.load(ui_base_url)
+    #     page.login(dynamic_test_user["username"], dynamic_test_user["password"])
+    #     assert page.is_login_successful()
